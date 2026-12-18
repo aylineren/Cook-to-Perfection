@@ -1,0 +1,50 @@
+Teksta balstīta ēdienu gatavošanas spēle ar 3 receptēm. Lietotājs var izvēlēties tikai no atbloķētajām receptēm.
+
+- Pirmā recepte (visvienkāršākā, tiek atbloķēta automātiski visiem) ir pieejama no paša sākuma.
+- Kad lietotājs ir pietiekami labi pabeidzis pirmo recepti, viņš atbloķē otro.
+- Lietotājs var vēlreiz izvēlēties recepti no pieejamajām (varbūt cikls? līdz lietotājs ieraksta "exit?").
+- Kad otrā recepte ir pietiekami labi pabeidzis, lietotājs atbloķē trešo.
+- Tas pats attiecas uz trešo recepti, un pēc pēdējās receptes pabeidzšanas lietotājs saņem ziņojumu, kurā viņš tiek apsveikts un teikts, ka tagad viņš var izvēlēties jebkuru recepti.
+
+Receptes pabeigšana un mini spēles=
+
+Es domāju, ka receptes pabeigšana var ietvert teksta mini spēļu pabeigšanu, būtībā tikai pareizā soļa izvēli katrā receptes posmā, un varbūt dažas citas mini spēles=?
+
+idejas:
+- pareizā soļa izvēle – lietotājam katrā receptes posmā jāizvēlas pareizais solis
+- laika mini spēle: spēle lietotājam nodrošina taimeri, kas skaita atpakaļ, un būtībā lietotājam ir jāuzraksta konkrēts vārds sekundē, kad taimeris sasniedz 0 (ne agrāk vai vēlāk). Piemēram, ēdiens tiek uzskatīts par nepietiekami pagatavotu, ja vārds ir uzrakstīts agri, vai piedegušu, ja tas ir uzrakstīts vēlu
+
+varētu būt vairāk soļu atkarībā no receptes sarežģītības, taču mini spēlēm jābūt no klases/funkcijas, ko var izmantot jebkurai receptei, mainoties tikai nosaukumiem.
+
+punktu skaitīšanas sistēma=
+pabeidzot mini spēles receptē, katrs solis/mini spēle dos vai nu patiesu, vai nepatiesu (labu vai sliktu pabeigšanu).
+
+idejas=
+- no gala produkta tiek atņemts punkts, ja lietotājs izvēlas nepareizu atbildi
+- punkts tiek atņemts arī tad, ja lietotājs iepriekš minētajā laika mini spēlē pārgatavo/nepietiekami pagatavo ēdienu
+
+receptes beigās spēle aprēķina pareizi pabeigto soļu procentuālo daļu
+
+- lietotājam ir nepieciešami vismaz 50% pareizi/patiesi/labi soļi, lai atbloķētu nākamo recepti
+- ja rezultāts ir zem 50%, spēle parāda ziņojumu, ka ēdiens bija briesmīgs un ka lietotājs diemžēl nevar iegūt drosmi atbloķēt nākamo recepti, tāpēc viņam ir jāpārtaisa iepriekšējā recepte
+
+(arī, ja lietotājs pabeidz visas receptes 100% apmērā, viņš saņem bonusa ziņojumu)
+
+Saglabājot failus un progresu=
+Spēle saglabās progresu failā. Saglabāšanas failā var būt šādas lietas:
+
+- lietotāja vārds, ko viņš ievada spēles sākumā
+- lietotāja vēlamais dzimums (tas ir vietniekvārdiem)
+- katras receptes statistika
+- kuras receptes ir atbloķētas/bloķētas
+- cik pilnības procents ir katrai receptei
+- cik reižu katra recepte ir mēģināta
+- vai lietotājs ir pabeidzis visu 100% apmērā
+
+Receptes atbloķēšana būs atkarīga no iepriekšējās receptes pilnības procenta (50%, lai atbloķētu nākamo).
+
+bonusa funkcijas=
+
+Ja lietotājs visas receptes pabeidz 100%, varētu būt kāda bonusa funkcija, piemēram, spēle sāktu saukt lietotāju par "šefpavāru" pirms viņa ievadītā vārda.
+
+Spēle varētu arī sniegt bonusa apsveikuma ziņojumu par visu pabeigšanu 100% perfekti?
