@@ -1,6 +1,6 @@
 # Cook to Perfection
 
-**Cook to Perfection** ir C++ valodā izstrādāta teksta gatavošanas spēle, kurā spēlētājam jāpagatavo 3 dažādas receptes, izpildot dažādus gatavošanas soļus.
+**Cook to Perfection** ir C++ valodā izstrādāta teksta gatavošanas spēle, kurā spēlētājam jāpagatavo dažādas receptes, izpildot dažādus gatavošanas soļus.
 
 Spēle darbojas terminālī, izmanto OOP un ārējos teksta failus spēlētāja datu, progresa un recepšu saglabāšanai.
 
