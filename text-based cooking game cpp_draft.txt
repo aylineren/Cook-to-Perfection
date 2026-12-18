@@ -1,0 +1,50 @@
+a text-based cooking game with 3 recipes. the user can only choose from recipes they've unlocked.
+
+- the first recipe (the easiest one, unlocked automatically for everyone) is available from the beginning
+- when the user completes the first recipe good enough, they unlock the second one
+- the user can choose a recipe once again from the available ones (maybe a loop? until the user writes exit?)
+- when completing the second recipe good enough, the user unlocks the third one
+- same thing for the third recipe, and after completing the last recipe good enough, the user gets a message congratulating them and saying that they can now choose any recipe
+
+recipe completion and minigames=
+
+i think completing a recipe can involve completing text-based minigames, basically just choosing the correct step at each stage of the recipe, and maybe some other minigames=?
+
+ideas:
+- choosing the correct step – the user has to choose the correct step in each stage of the recipe
+- timing minigame: the game gives the user a timer that counts down, and basically the user has to write a specific word the second the timer reaches 0 (not earlier or later). the food, for example, is considered undercooked if the word is written early or burnt if it's written late
+
+there could be more steps depending on how hard the recipe is, but the minigames should come from a class/function that can be used for any recipe, with only the names changing.
+
+scoring system=
+when completing the minigames in a recipe, each step/minigame will give either a true or false (good or bad completion).
+
+ideas=
+- a point gets taken off the final product if the user chooses a wrong answer
+- a point also gets taken off if the user overcooks/undercooks the food in the timing minigame mentioned previously
+
+at the end of the recipe, the game calculates the percentage of correctly completed steps.
+
+- the user needs at least 50% correct/true/good steps to unlock the next recipe
+- if the result is under 50%, the game prints a message saying that the food was horrible and that the user unfortunately cannot gain the courage to unlock the next recipe, so they have to redo the previous recipe
+
+(also, if the user completes all recipes at 100%, they get a bonus message)
+
+saving files and progress=
+the game will save progress in a file. the saving file could have things like:
+
+- the user's name, which they input at the beginning of the game
+- the user's preferred gender (this is for pronouns)
+- statistics of each recipe
+- which recipes are unlocked/locked
+- what percentage of perfection each recipe has
+- how many times each recipe has been attempted
+- whether the user has completed everything at 100%
+
+recipe unlocking will depend on the perfection percentage of the previous recipe (50% to unlock the next one).
+
+bonus features=
+
+if the user completes all recipes at 100%, there could be some kind of bonus feature, like the game starts calling the user "Chef" before their inputted name.
+
+the game could also give a bonus congratulatory message for completing everything with 100% perfection??
