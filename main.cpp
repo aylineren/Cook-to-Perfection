@@ -129,7 +129,7 @@ string ielasitTekstu()
 {
     string rinda;
     if (!nolasitRindu(cin, rinda)) {
-        cout << "\nIevade beigusies. Spēle tiek aizvērta.\n";
+        cout << "\nIevade beigusies. Spele tiek aizverta.\n";
         exit(0);
     }
     return rinda;
@@ -148,7 +148,7 @@ int ielasitVeselu(int min, int max)
             if (p == rinda.size() && n >= min && n <= max) return n;
         }
         catch (...) {}
-        cout << "Nederīga ievade. Ievadi skaitli no " << min << " līdz " << max << ": ";
+        cout << "Nederiga ievade. Ievadi skaitli no " << min << " lidz " << max << ": ";
     }
 }
 
@@ -165,11 +165,11 @@ double ielasitSkaitli()
             if (pozicija == rinda.size()) return skaitlis;
         }
         catch (...) {}
-        cout << "Nederīga ievade. Ievadi skaitli: ";
+        cout << "Nederiga ievade. Ievadi skaitli: ";
     }
 }
 
-Speletajs::Speletajs() : vards("Šefpavārs"), meistarsPavars(false) {}
+Speletajs::Speletajs() : vards("Sefpavars"), meistarsPavars(false) {}
 
 string Speletajs::iegutVardu() const { return vards; }
 bool Speletajs::irmeistarsPavars() const { return meistarsPavars; }
@@ -201,14 +201,14 @@ bool Minispeles::speletAtbilzuIzveli(const string& jautajums, const vector<strin
 {
     cout << jautajums << "\n";
     for (size_t i = 0; i < varianti.size(); i++) cout << i + 1 << ". " << varianti[i] << "\n";
-    cout << "Tava izvēle: ";
+    cout << "Tava izvele: ";
     int izvele = ielasitVeselu(1, static_cast<int>(varianti.size()));
 
     if (izvele == pareizaisNumurs) {
         cout << "Pareizi!\n";
         return true;
     }
-    cout << "Nepareizi. Pareizā atbilde: " << varianti[pareizaisNumurs - 1] << "\n";
+    cout << "Nepareizi. Pareiza atbilde: " << varianti[pareizaisNumurs - 1] << "\n";
     return false;
 }
 
@@ -216,11 +216,11 @@ bool Minispeles::speletLaikaIzaicinajumu(const string& teksts, const string& var
 {
     cout << teksts << "\n";
     cout << "Taimeris: " << sekundes << " sekundes.\n";
-    cout << "Kad taimeris sāksies, ieraksti vārdu \"" << vards << "\" un nospied Enter tieši tad, kad taimeris sasniegs nulli.\n";
-    cout << "Nospied Enter, lai sāktu taimeri...";
+    cout << "Kad taimeris saksies, ieraksti vardu \"" << vards << "\" un nospied Enter tiesi tad, kad taimeris sasniegs nulli.\n";
+    cout << "Nospied Enter, lai saktu taimeri...";
     ielasitTekstu();
 
-    cout << "Taimeris sākts! Atskaite no " << sekundes << " sekundēm. Raksti: " << vards << "\n";
+    cout << "Taimeris sakts! Atskaite no " << sekundes << " sekundem. Raksti: " << vards << "\n";
     auto sakums = chrono::steady_clock::now();
     string ievade = ielasitTekstu();
     auto beigas = chrono::steady_clock::now();
@@ -230,10 +230,10 @@ bool Minispeles::speletLaikaIzaicinajumu(const string& teksts, const string& var
     cout << "Tavs laiks: " << pagajis << " sekundes.\n";
     cout << defaultfloat << setprecision(6);
 
-    if (ievade != vards) { cout << "Nepareizs vārds.\n"; return false; }
-    if (pagajis < sekundes - tolerance) { cout << "Pārāk agri!\n"; return false; }
-    if (pagajis > sekundes + tolerance) { cout << "Pārāk vēlu!\n"; return false; }
-    cout << "Lieliski noķerts!\n";
+    if (ievade != vards) { cout << "Nepareizs vards.\n"; return false; }
+    if (pagajis < sekundes - tolerance) { cout << "Parak agri!\n"; return false; }
+    if (pagajis > sekundes + tolerance) { cout << "Parak velu!\n"; return false; }
+    cout << "Lieliski nokerts!\n";
     return true;
 }
 
@@ -300,7 +300,7 @@ bool FailuParvaldnieks::ieladetSpeletaju(Speletajs& speletajs)
 void FailuParvaldnieks::saglabatSpeletaju(const Speletajs& speletajs)
 {
     ofstream fails(speletajaFails);
-    if (!fails.is_open()) { cout << "Brīdinājums: neizdevās saglabāt spēlētāja datus.\n"; return; }
+    if (!fails.is_open()) { cout << "Bridinajums: neizdevas saglabat speletaja datus.\n"; return; }
     fails << speletajs.iegutVardu() << ";"
           << (speletajs.irmeistarsPavars() ? 1 : 0) << "\n";
 }
@@ -415,7 +415,7 @@ bool FailuParvaldnieks::ieladetReceptes(vector<Recepte>& receptes)
 void FailuParvaldnieks::saglabatProgresu(const vector<Recepte>& receptes)
 {
     ofstream fails(progresaFails);
-    if (!fails.is_open()) { cout << "Brīdinājums: neizdevās saglabāt progresu.\n"; return; }
+    if (!fails.is_open()) { cout << "Bridinajums: neizdevas saglabat progresu.\n"; return; }
     for (const Recepte& recepte : receptes)
         fails << recepte.iegutId() << ";" << (recepte.irAtbloketa() ? 1 : 0) << ";"
               << recepte.iegutLabakoRezultatu() << ";" << recepte.iegutMeginajumus() << "\n";
@@ -430,12 +430,12 @@ string Spele::uzruna() const
 void Spele::izveidotProfilu()
 {
     cout << "> COOK TO PERFECTION <\n\n";
-    cout << "Laipni lūdzam! Cook to Perfection ir C++ valodā izstrādāta teksta gatavošanas spēle, kurā tev jāpagatavo dažādas receptes, izpildot dažādus gatavošanas soļus!\n";
+    cout << "Laipni ludzam! Cook to Perfection ir C++ valoda izstradata teksta gatavosanas spele, kura tev japagatavo dazadas receptes, izpildot dazadus gatavosanas solus!\n";
 
     string vards;
     while (vards.empty())
     {
-        cout << "Ievadi savu vārdu: ";
+        cout << "Ievadi savu vardu: ";
         vards = ielasitTekstu();
         for (char& c : vards) if (c == ';') c = ' ';
     }
@@ -466,10 +466,10 @@ void Spele::saktSpeli()
 void Spele::raditIzvelni()
 {
     cout << "\n> COOK TO PERFECTION < \n\n";
-    cout << "Laipni lūdzam, " << uzruna() << "!\n\n";
-    cout << "1. Apskatīt receptes\n";
-    cout << "2. Iziet no spēles\n";
-    cout << "Tava izvēle: ";
+    cout << "Laipni ludzam, " << uzruna() << "!\n\n";
+    cout << "1. Apskatit receptes\n";
+    cout << "2. Iziet no speles\n";
+    cout << "Tava izvele: ";
 }
 
 void Spele::receptuIzvelne()
@@ -485,19 +485,19 @@ void Spele::receptuIzvelne()
             cout << i + 1 << ". " << receptes[i].iegutNosaukumu() << " – " << receptes[i].iegutGrutibu() << " – ";
             if (receptes[i].irAtbloketa())
             {
-                cout << "Atbloķēta – Labākais rezultāts: " << receptes[i].iegutLabakoRezultatu() << "%\n";
+                cout << "Atbloketa - Labakais rezultats: " << receptes[i].iegutLabakoRezultatu() << "%\n";
             }
             else
             {
-                cout << "Bloķēta!\n";
+                cout << "Bloketa!\n";
             }
         }
-        cout << skaits + 1 << ". Atpakaļ uz galveno izvēlni\n";
-        cout << "Tava izvēle: ";
+        cout << skaits + 1 << ". Atpakal uz galveno izvelni\n";
+        cout << "Tava izvele: ";
 
         int izvele = ielasitVeselu(1, skaits + 1);
         if (izvele == skaits + 1) atpakal = true;
-        else if (!receptes[izvele - 1].irAtbloketa()) cout << "Šī recepte vēl ir bloķēta.\n";
+        else if (!receptes[izvele - 1].irAtbloketa()) cout << "Si recepte vel ir bloketa.\n";
         else speletRecepti(izvele - 1);
     }
 }
@@ -526,13 +526,13 @@ void Spele::speletRecepti(int indekss)
     int kvalitate = veiksmigiSoli * 100 / kopaSoli;
 
     cout << "\nRecepte pabeigta!\n";
-    cout << "Veiksmīgi soļi: " << veiksmigiSoli << " no " << kopaSoli << "\n";
-    cout << "Izpildes kvalitāte: " << kvalitate << "%\n";
+    cout << "Veiksmigi soli: " << veiksmigiSoli << " no " << kopaSoli << "\n";
+    cout << "Izpildes kvalitate: " << kvalitate << "%\n";
 
     if (kvalitate < 50) {
-        cout << "Recepte neizdevās. Nākamā recepte paliek bloķēta, mēģini vēlreiz!\n";
+        cout << "Recepte neizdevas. Nakama recepte paliek bloketa, megini velreiz!\n";
     } else if (kvalitate < 100) {
-        cout << "Recepte veiksmīga! Labs darbs, " << uzruna() << "!\n";
+        cout << "Recepte veiksmiga! Labs darbs, " << uzruna() << "!\n";
     } else {
         cout << "Recepte pagatavota perfekti! Tu esi izcils/a, " << uzruna() << "!\n";
     }
@@ -543,7 +543,7 @@ void Spele::speletRecepti(int indekss)
 
     if (!nakamaBijaAtbloketa && receptes[indekss + 1].irAtbloketa())
     {
-        cout << "Atbloķēta jauna recepte: " << receptes[indekss + 1].iegutNosaukumu() << "!\n";
+        cout << "Atbloketa jauna recepte: " << receptes[indekss + 1].iegutNosaukumu() << "!\n";
     }
 }
 
@@ -561,10 +561,10 @@ void Spele::parbauditProgresu()
         failuParvaldnieks.saglabatSpeletaju(speletajs);
 
         cout << "\nApsveicam, Chef " << speletajs.iegutVardu() << "!\n\n";
-        cout << "Tu esi apguvis/apguvusi visas trīs receptes\n";
-        cout << "ar nevainojamu precizitāti.\n\n";
-        cout << "Tu oficiāli esi kļuvis/kļuvusi par Master Chef!\n\n";
-        cout << "Laiks svinēt!\n";
+        cout << "Tu esi apguvis/apguvusi visas tris receptes\n";
+        cout << "ar nevainojamu precizitati.\n\n";
+        cout << "Tu oficiali esi kluvis/kluvusi par Master Chef!\n\n";
+        cout << "Laiks svinet!\n";
     }
 
     failuParvaldnieks.saglabatProgresu(receptes);
@@ -574,7 +574,7 @@ void Spele::izietNoSpeles()
 {
     failuParvaldnieks.saglabatProgresu(receptes);
     failuParvaldnieks.saglabatSpeletaju(speletajs);
-    cout << "\nPaldies par spēli, " << uzruna() << "! Uz redzēšanos!\n";
+    cout << "\nPaldies par speli, " << uzruna() << "! Uz redzesanos!\n";
 }
 
 int main()

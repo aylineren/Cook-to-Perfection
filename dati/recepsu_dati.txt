@@ -1,18 +1,18 @@
-R;1;Pankūkas;Viegla
-A;Ar ko sākt pankūku mīklas gatavošanu?;Ar pannas karsēšanu bez eļļas|Ar sausajām sastāvdaļām bļodā|Ar pankūku apgriešanu|Ar cukura kausēšanu;2
-C;Cik gramu miltu vajag četrām pankūkām?;100|200|500|1000;200
-B;Panna uzkarst. Ievadi vārdu karsts, kad taimeris sasniedz nulli.;karsts;5;1.5
-A;Kad pankūka jāapgriež?;Uzreiz pēc ielikšanas pannā|Nekad|Kad virspusē parādās burbuļi|Kad tā sāk dūmot;3
-R;2;Cigkofte;Vidēja
-A;Kas ir cigkoftes galvenā sastāvdaļa?;Rīsi|Bulgurs|Kartupeļi|Griķi;2
-C;Cik ml verdoša ūdens vajag 200 g smalkā bulgura uzmērcēšanai?;100|200|400|1000;200
-B;Bulgurs uzbriest. Ievadi vārdu briest, kad taimeris sasniedz nulli.;briest;8;1.5
-A;Kas piešķir cigkoftei sarkano krāsu un garšu?;Medus|Piens|Tomātu un paprikas pasta|Šokolāde;3
-C;Cik gramu tomātu pastas vajag šai porcijai?;10|50|100|500;50
-R;3;Kruasāni;Grūta
-A;Kāds ir sviests kruasānu mīklas kārtošanai?;Izkusis šķidrs|Auksts, bet lokans|Sasaldēts akmens cietumā|Karsts;2
-C;Cik reižu mīklu parasti salokām kārtošanas laikā?;1|3|10|20;3
-B;Mīklai jāatpūšas. Ievadi vārdu pauze, kad taimeris sasniedz nulli.;pauze;10;1.2
-A;Pie kādas temperatūras cep kruasānus?;Apmēram 50 grādiem|Apmēram 20 grādiem|Apmēram 400 grādiem|Apmēram 200 grādiem;4
-C;Cik minūtes cept kruasānus?;3|15|45|90;15
-A;Ar ko ieziež kruasānus pirms cepšanas, lai tie spīdētu?;Ar ūdeni|Ar sāli|Ar sakultu olu|Ar etiķi;3
+R;1;Pankukas;Viegla
+A;Ar ko sakt pankuku miklas gatavosanu?;Ar pannas karsesanu bez ellas|Ar sausajam sastavdalam bloda|Ar pankuku apgriesanu|Ar cukura kausesanu;2
+C;Cik gramu miltu vajag cetram pankukam?;100|200|500|1000;200
+B;Panna uzkarst. Ievadi vardu karsts, kad taimeris sasniedz nulli.;karsts;5;1.5
+A;Kad pankuka jaapgriez?;Uzreiz pec ieliksanas panna|Nekad|Kad virspuse paradas burbuli|Kad ta sak dumot;3
+R;2;Cigkofte;Videja
+A;Kas ir cigkoftes galvena sastavdala?;Risi|Bulgurs|Kartupeli|Griki;2
+C;Cik ml verdosa udens vajag 200 g smalka bulgura uzmercesanai?;100|200|400|1000;200
+B;Bulgurs uzbriest. Ievadi vardu briest, kad taimeris sasniedz nulli.;briest;8;1.5
+A;Kas pieskir cigkoftei sarkano krasu un garsu?;Medus|Piens|Tomatu un paprikas pasta|Sokolade;3
+C;Cik gramu tomatu pastas vajag sai porcijai?;10|50|100|500;50
+R;3;Kruasani;Gruta
+A;Kads ir sviests kruasanu miklas kartosanai?;Izkusis skidrs|Auksts, bet lokans|Sasaldets akmens cietuma|Karsts;2
+C;Cik reizu miklu parasti salokam kartosanas laika?;1|3|10|20;3
+B;Miklai jaatpusas. Ievadi vardu pauze, kad taimeris sasniedz nulli.;pauze;10;1.2
+A;Pie kadas temperaturas cep kruasanus?;Apmeram 50 gradiem|Apmeram 20 gradiem|Apmeram 400 gradiem|Apmeram 200 gradiem;4
+C;Cik minutes cept kruasanus?;3|15|45|90;15
+A;Ar ko ieziez kruasanus pirms cepsanas, lai tie spidetu?;Ar udeni|Ar sali|Ar sakultu olu|Ar etiki;3
